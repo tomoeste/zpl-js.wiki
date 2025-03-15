@@ -1,6 +1,6 @@
 # Roadmap
 
-The approach I plan to take to implement more features and polish existing ones:
+This is my current roadmap for the project. I don't have a timeline in mind but will work on it as time allows.
 
 - [x] Implement core ZPL II commands
 - [x] Setup Playground with editor and live preview, doc site
