@@ -5,6 +5,7 @@ The approach I plan to take to implement more features and polish existing ones:
 - [x] Initial support for live print with zpl-js-listener
 - [x] Export as *.zpl, *.png, *.pdf
 - [ ] Implement remaining barcode commands
+- [ ] Fix mobile UX on site
 - [ ] Fully implement font commands
 - [ ] Update Playground presets
 - [ ] Implement other graphics commands
