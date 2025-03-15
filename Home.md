@@ -1,3 +1,5 @@
+# Roadmap
+
 The approach I plan to take to implement more features and polish existing ones:
 
 - [x] Implement core ZPL II commands
