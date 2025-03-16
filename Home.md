@@ -6,8 +6,8 @@ This is my current roadmap for the project. I don't have a timeline in mind but 
 - [x] Setup Playground with editor and live preview, doc site
 - [x] Initial support for live print with zpl-js-listener
 - [x] Export as *.zpl, *.png, *.pdf
-- [ ] Implement remaining barcode commands
-- [ ] Fix mobile UX on site
+- [x] Fix mobile UX on site
+- [ ] Implement remaining barcode commands (partially done)
 - [ ] Fully implement font commands
 - [ ] Update Playground presets
 - [ ] Implement other graphics commands
