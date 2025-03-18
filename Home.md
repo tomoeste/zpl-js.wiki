@@ -15,4 +15,5 @@ This is my current roadmap for the project. I don't have a timeline in mind but 
 - [ ] Export as *.svg
 - [ ] Support image embed
 - [ ] Support other fonts for non-English languages
+- [ ] Configurable logger
 - [ ] Remaining ZPL II commands
